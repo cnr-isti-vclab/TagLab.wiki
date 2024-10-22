@@ -1,16 +1,16 @@
 # Installing TagLab
 
-### Step 0: Dependencies
+### Step 1: Dependencies
 
-Before installing TagLab, be sure to have installed __a 64 bit version of Python 3.8.x, 3.9.x, or 3.10.x__, and __NVIDIA CUDA Toolkit__ on Linux or Windows.
+Before installing TagLab, be sure to have installed __a 64 bit version of __Python 3.11__, and __NVIDIA CUDA Toolkit__ on Linux or Windows.
 
 NVIDIA CUDA Toolkits can be downloaded at the following links:
 
-* [CUDA Toolkit 11.3](https://developer.nvidia.com/cuda-11.3.0-download-archive)<br>
-* [CUDA Toolkit 11.6](https://developer.nvidia.com/cuda-11-6-0-download-archive) (Recommended)<br>
-* [CUDA Toolkit 11.7](https://developer.nvidia.com/cuda-11-7-0-download-archive)<br>
+* [CUDA Toolkit 11.8](https://developer.nvidia.com/cuda-11-8-0-download-archive)<br>
+* [CUDA Toolkit 12.1](https://developer.nvidia.com/cuda-12-1-0-download-archive)<br>
+* [CUDA Toolkit 12.4](https://developer.nvidia.com/cuda-12-4-0-download-archive)<br>
 
-__IMPORTANT NOTE: When you install Python under Windows pay attention to add it to the PATH and to click on Disable PATH Limit Length__ before leaving the setup (see the screenshots below). 
+__IMPORTANT NOTE: When you install Python under Windows pay attention to add it to the PATH and to click on Disable PATH Limit Length__ before leaving the setup (see the screenshots below, it is about Python 3.8 but the option is the same for Python 3.11). 
 
 <p align="center"">
 <img src="https://github.com/cnr-isti-vclab/TagLab/blob/main/docs/python-installation-add-to-PATH.png" width=600px>
@@ -31,16 +31,17 @@ Under Windows, you need also to install the Visual Studio Redistributable. Downl
 
 #### Linux
 
-Under Linux, if you use a debian-based distribution (e.g. Ubuntu), except for python and nvcc, there are no other real requirements: the installer will take care of get and install all the dependencies. If you don't use the APT package manager (not ubuntu or debian derived distros), you'll need to install manually the gdal library (the command `gdal-config --version` should output the gdal library version), and `cmake`. Check out for your distribution how to install these two packages!
+Under Linux, if you use a debian-based distribution (e.g. Ubuntu), except for python and nvcc, there are no other real requirements: the TagLab installer will take care of get and install all the dependencies. If you do not use the APT package manager (not ubuntu or debian derived distros), you'll need to install manually the GDAL library (the command `gdal-config --version` should output the gdal library version), and `cmake`. Check out for your distribution how to install these two packages!
 
 #### MacOS
 
 On MacOS, the only real requirement (besides python) is the HomeBrew package manager: be sure to have it installed before running the installer. You can check [here](https://brew.sh/) the instructions on how to install it. If you don't want to install the HomeBrew package manager, be sure to install the gdal library manually (the command `gdal-config --version` should output the gdal library version), and `cmake`.
+Take care that on MacOS the GPU accelerated version is not available, at the moment.
 
-### Step 1: Clone the repository
+### Step 2: Clone the repository
 Just click on the "Clone or Download" button at the top of this page and unzip the whole package in a folder of your choice.
 
-### Step 2: Install all the dependencies
+### Step 3: Launch TagLab installer
 
 - open a terminal (not python prompt!);
 - change directory to the TagLab main directory: type `cd ` (be sure to type the space after `cd`) and then drag and drop into the terminal the TagLab folder; then click `enter`;
@@ -55,7 +56,7 @@ or, on Windows:
 python.exe install.py
 ```
 
-The script will automatically install the remaining libraries required by TagLab and download the network weights.
+The install script will automatically install the remaining libraries required by TagLab and download the network weights.
 If NVIDIA CUDA Toolkit is not supported by your machine, the script will ask to install the cpu version.
 You can bypass this step and force to install the cpu version directly by running
 ```
