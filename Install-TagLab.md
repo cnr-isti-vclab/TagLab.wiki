@@ -74,7 +74,7 @@ or, on Windows:
 python.exe install.py cpu
 ```
 
-### Step 3: Run
+### Step 4: Run
 Just start `TagLab.py` from a command shell or your preferred Python IDE.
 
 From a terminal simply write:
