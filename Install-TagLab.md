@@ -58,7 +58,7 @@ python.exe install.py
 
 The `install.py` script will automatically install the remaining libraries required by TagLab and download the network weights.
 If NVIDIA CUDA Toolkit is not supported by your machine, the script will ask to install the cpu version.
-If you launch the script with the option SAM it install additional segmentation tools based on the Segment Anything (SAM) network (more information here). 
+If you launch the script with the option SAM it install additional segmentation tools based on the Segment Anything (SAM) network (you can find more information on the official GitHub page [here](https://github.com/facebookresearch/segment-anything)). 
 
 ```
 python.exe install.py SAM
