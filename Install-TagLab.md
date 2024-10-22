@@ -10,7 +10,7 @@ NVIDIA CUDA Toolkits can be downloaded at the following links:
 * [CUDA Toolkit 12.1](https://developer.nvidia.com/cuda-12-1-0-download-archive)<br>
 * [CUDA Toolkit 12.4](https://developer.nvidia.com/cuda-12-4-0-download-archive)<br>
 
-__IMPORTANT NOTE: When you install Python under Windows pay attention to add it to the PATH and to click on Disable PATH Limit Length__ before leaving the setup (see the screenshots below, it is about Python 3.8 but the option is the same for Python 3.11). 
+__IMPORTANT NOTE: When you install Python under Windows pay attention to add it to the PATH and to click on Disable PATH Limit Length__ before leaving the setup (see the screenshots below, they are about Python 3.8 but the options are the same for Python 3.11). 
 
 <p align="center"">
 <img src="https://github.com/cnr-isti-vclab/TagLab/blob/main/docs/python-installation-add-to-PATH.png" width=600px>
