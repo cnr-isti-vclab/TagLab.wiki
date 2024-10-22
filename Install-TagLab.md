@@ -2,7 +2,7 @@
 
 ### Step 1: Dependencies
 
-Before installing TagLab, be sure to have installed __a 64 bit version of __Python 3.11__, and __NVIDIA CUDA Toolkit__ on Linux or Windows.
+Before installing TagLab, be sure to have installed a 64 bit version of __Python 3.11__, and __NVIDIA CUDA Toolkit__ on Linux or Windows.
 
 NVIDIA CUDA Toolkits can be downloaded at the following links:
 
