@@ -2,7 +2,7 @@
 
 ### Step 1: Dependencies
 
-Before installing TagLab, be sure to have installed a 64 bit version of __Python 3.11__, and __NVIDIA CUDA Toolkit__ on Linux or Windows.
+Before installing TagLab, make sure that you have installed a 64 bit version of __Python 3.11__, and __NVIDIA CUDA Toolkit__ on Linux or Windows.
 
 NVIDIA CUDA Toolkits can be downloaded at the following links:
 
@@ -10,7 +10,7 @@ NVIDIA CUDA Toolkits can be downloaded at the following links:
 * [CUDA Toolkit 12.1](https://developer.nvidia.com/cuda-12-1-0-download-archive)<br>
 * [CUDA Toolkit 12.4](https://developer.nvidia.com/cuda-12-4-0-download-archive)<br>
 
-__IMPORTANT NOTE: When you install Python under Windows pay attention to add it to the PATH and to click on Disable PATH Limit Length__ before leaving the setup (see the screenshots below, they are about Python 3.8 but the options are the same for Python 3.11). 
+__IMPORTANT NOTE: When installing Python on Windows be sure to add it to the PATH and check the Disable PATH Limit Length__ before exiting the setup (see the screenshots below, they are about Python 3.8 but the options are the same for Python 3.11). 
 
 <p align="center"">
 <img src="https://github.com/cnr-isti-vclab/TagLab/blob/main/docs/python-installation-add-to-PATH.png" width=600px>
@@ -56,15 +56,15 @@ or, on Windows:
 python.exe install.py
 ```
 
-The `install.py` script will automatically install the remaining libraries required by TagLab and download the network weights.
+The `install.py` script will automatically install the remaining libraries required by TagLab and download the network weights used in the interactive AI-based segmentation tools.
 If NVIDIA CUDA Toolkit is not supported by your machine, the script will ask to install the cpu version.
-If you launch the script with the option SAM it install additional segmentation tools based on the Segment Anything (SAM) network (you can find more information on the official GitHub page [here](https://github.com/facebookresearch/segment-anything)). 
+If you launch the script with the SAM option, the installation will include two additional segmentation tools based on the Segment Anything (SAM) network (more information on the official GitHub page [here](https://github.com/facebookresearch/segment-anything)). These latter tools requires at least 8 GB of GPU RAM to work properly.
 
 ```
 python.exe install.py SAM
 ```
 
-To install the cpu version run:
+If your machine does not support the NVIDIA CUDA Toolkit, you can install the cpu version of TagLab with the following command:
 ```
 python3 install.py cpu
 ```
