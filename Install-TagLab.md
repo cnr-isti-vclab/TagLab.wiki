@@ -2,13 +2,7 @@
 
 ### Step 1: Dependencies
 
-Before installing TagLab, make sure that you have installed a 64 bit version of __Python 3.11__, and __NVIDIA CUDA Toolkit__ on Linux or Windows.
-
-NVIDIA CUDA Toolkits can be downloaded at the following links:
-
-* [CUDA Toolkit 11.8](https://developer.nvidia.com/cuda-11-8-0-download-archive)<br>
-* [CUDA Toolkit 12.1](https://developer.nvidia.com/cuda-12-1-0-download-archive)<br>
-* [CUDA Toolkit 12.4](https://developer.nvidia.com/cuda-12-4-0-download-archive)<br>
+Before installing TagLab, make sure that you have installed a 64 bit version of __Python 3.11__, and a working NVIDIA driver on Linux or Windows (AMD ROCm is supported only on Linux).
 
 __IMPORTANT NOTE: When installing Python on Windows be sure to add it to the PATH and check the Disable PATH Limit Length__ before exiting the setup (see the screenshots below, they are about Python 3.8 but the options are the same for Python 3.11). 
 
@@ -17,13 +11,23 @@ __IMPORTANT NOTE: When installing Python on Windows be sure to add it to the PAT
 <img src="https://github.com/cnr-isti-vclab/TagLab/blob/main/docs/python-disable-path-length-limit.png" width=600px>
 </p>
 
-You can check if Python and CUDA are properly installed by running the following commands in a shell (bash on Linux, poweshell on Windows; for MacOS just check the Python version):
+You can check if Python is properly installed by running the following commands in a shell:
 
 ```
 python3 --version
-nvcc --version
 ```
-If python and cuda are properly installed, both commands will print their versions.
+
+If you are not using MacOS, you can check if NVIDIA CUDA is properly installed by running the following commands in a shell:
+
+```
+nvidia-smi
+```
+
+If everything is working correctly something similar should appear:
+
+![image](https://github.com/user-attachments/assets/35e0ccad-cc77-4595-abb6-9aa6a334a4da)
+
+If your CUDA version is older than 11.8, consider to upgrade your drivers!
 
 #### Windows
 
@@ -31,7 +35,7 @@ Under Windows, you need also to install the Visual Studio Redistributable. Downl
 
 #### Linux
 
-Under Linux, if you use a debian-based distribution (e.g. Ubuntu), except for python and nvcc, there are no other real requirements: the TagLab installer will take care of get and install all the dependencies. If you do not use the APT package manager (not ubuntu or debian derived distros), you'll need to install manually the GDAL library (the command `gdal-config --version` should output the gdal library version), and `cmake`. Check out for your distribution how to install these two packages!
+Under Linux, if you use a debian-based distribution (e.g. Ubuntu), except for python and nvidia, there are no other real requirements: the TagLab installer will take care of get and install all the dependencies. If you do not use the APT package manager (not ubuntu or debian derived distros), you'll need to install manually the GDAL library (the command `gdal-config --version` should output the gdal library version), and `cmake`. Check out for your distribution how to install these two packages!
 
 #### MacOS
 
@@ -57,7 +61,7 @@ python.exe install.py
 ```
 
 The `install.py` script will automatically install the remaining libraries required by TagLab and download the network weights used in the interactive AI-based segmentation tools.
-If NVIDIA CUDA Toolkit is not supported by your machine, the script will ask to install the cpu version.
+If NVIDIA CUDA Toolkit is not supported by your machine, the script will install the cpu version.
 If you launch the script with the SAM option, the installation will include two additional segmentation tools based on the Segment Anything (SAM) network (more information on the official GitHub page [here](https://github.com/facebookresearch/segment-anything)). These latter tools requires at least 8 GB of GPU RAM to work properly.
 
 ```
@@ -96,7 +100,7 @@ To test if TagLab works correctly, try to open the sample project available in t
 * The update of the 7th of October 2022 introduce a dependency from `pycocotools` to export dataset in COCO format. After this update you need
 to install Microsoft Visual C++ Build Tools from this link [link](https://visualstudio.microsoft.com/visual-cpp-build-tools) (for Windows) and re-run install.py (for all systems). 
 
-* If PyQt not work properly under WIndows (e.g. import problems when TagLab is launched) perhaps the Microsoft Visual C++ Redistributable is not installed on your machine. Download and install it using this [link](https://aka.ms/vs/17/release/vc_redist.x64.exe) .
+* If PyQt not work properly under Windows (e.g. import problems when TagLab is launched) perhaps the Microsoft Visual C++ Redistributable is not installed on your machine. Download and install it using this [link](https://aka.ms/vs/17/release/vc_redist.x64.exe) .
 
 * Note that, **the versions of Python older than 3.11 are no more supported**.
 
