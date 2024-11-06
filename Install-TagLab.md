@@ -1,10 +1,15 @@
 # Installing TagLab
 
+First of all, clone the TagLab repository on your machine. 
+
+To do this, go on GitHub and just click on the "Clone or Download" button at the top of the page and unzip the whole package in a folder of your choice.
+
+
 ## Windows
 
 Before installing TagLab, make sure that you have installed a 64 bit version of __Python 3.11__, and a working NVIDIA driver.
 
-__IMPORTANT NOTE: When installing Python on Windows be sure to add it to the PATH and check the Disable PATH Limit Length__ before exiting the setup (see the screenshots below). 
+__IMPORTANT NOTE: Be sure to add it to the PATH and check the Disable PATH Limit Length__ before exiting the setup (see the screenshots below). 
 
 <p align="center"">
 <img src="https://github.com/cnr-isti-vclab/TagLab/blob/main/docs/python-installation-add-to-PATH.png" width=600px>
@@ -30,10 +35,6 @@ If everything is working correctly something similar should appear:
 If your CUDA version is older than 11.8, consider to upgrade your drivers!
 
 You need also to install the Visual Studio Redistributable. Download them from this [link](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170). 
-
-#### Clone the repository
-
-Go on GitHub and just click on the "Clone or Download" button at the top of this page and unzip the whole package in a folder of your choice.
 
 #### Installation
 
@@ -61,10 +62,6 @@ Under Linux, if you use a debian-based distribution (e.g. Ubuntu), except for py
 
 The next two steps are similar to the ones for Windows:
 
-#### Clone the repository
-
-Go on GitHub and just click on the "Clone or Download" button at the top of this page and unzip the whole package in a folder of your choice.
-
 #### Installation
 
 - Open a terminal (not a python prompt!);
@@ -85,10 +82,6 @@ On MacOS, the only real requirement (besides python 3.11) is the HomeBrew packag
 Take care that on MacOS the GPU accelerated version is not available, at the moment.
 
 The next two steps are similar to the ones for Windows:
-
-#### Clone the repository
-
-Go on GitHub and just click on the "Clone or Download" button at the top of this page and unzip the whole package in a folder of your choice.
 
 #### Launch TagLab installer
 
