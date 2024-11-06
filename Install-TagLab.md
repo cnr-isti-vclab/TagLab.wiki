@@ -1,6 +1,6 @@
 # Installing TagLab
 
-### Windows
+## Windows
 
 Before installing TagLab, make sure that you have installed a 64 bit version of __Python 3.11__, and a working NVIDIA driver.
 
@@ -55,7 +55,7 @@ python.exe install.py NO-SAM
 ``` 
 
 
-### Linux
+## Linux
 
 Under Linux, if you use a debian-based distribution (e.g. Ubuntu), except for python and NVIDIA CUDA driver, there are no other real requirements (note that AMD ROCm is supported on Linux): the TagLab installer will take care of get and install all the dependencies. If you do not use the APT package manager (not ubuntu or debian derived distros), you'll need to install manually the GDAL library (the command `gdal-config --version` should output the gdal library version), and `cmake`. Check out for your distribution how to install these two packages!
 
@@ -79,7 +79,7 @@ See the Windows instructions to install the version without the SAM network, tha
 See the MacOs instructions on how to install the version without 
 
 
-### MacOS
+## MacOS
 
 On MacOS, the only real requirement (besides python 3.11) is the HomeBrew package manager: be sure to have it installed before running the TagLab installer. You can check [here](https://brew.sh/) the instructions on how to install it. If you don't want to install the HomeBrew package manager, be sure to install the gdal library manually (the command `gdal-config --version` should output the gdal library version), and `cmake`.
 Take care that on MacOS the GPU accelerated version is not available, at the moment.
