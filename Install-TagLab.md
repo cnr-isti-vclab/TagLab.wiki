@@ -2,7 +2,7 @@
 
 First of all, clone the TagLab repository on your machine. 
 
-To do this, go on GitHub and just click on the "Clone or Download" button at the top of the page and unzip the whole package in a folder of your choice.
+To do this, just click on the "Clone or Download" button at the top of the TagLab page on GitHub and unzip the whole package in a folder of your choice.
 
 
 ## Windows
