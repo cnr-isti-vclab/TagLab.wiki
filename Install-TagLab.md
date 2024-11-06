@@ -35,7 +35,7 @@ If your CUDA version is older than 11.8, consider to upgrade your drivers!
 
 You need also to install the Visual Studio Redistributable. Download them from this [link](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170). 
 
-#### Installation
+#### Launch TagLab installer
 
 - Open a terminal (not a python prompt!);
 - change directory to the TagLab main directory: type `cd ` (be sure to type the space after `cd`) and then drag and drop into the terminal the TagLab folder; then click `enter`;
@@ -61,7 +61,7 @@ Under Linux, if you use a debian-based distribution (e.g. Ubuntu), except for py
 
 The next two steps are similar to the ones for Windows:
 
-#### Installation
+#### Launch TagLab installer
 
 - Open a terminal (not a python prompt!);
 - change directory to the TagLab main directory: type `cd ` (be sure to type the space after `cd`) and then drag and drop into the terminal the TagLab folder; then click `enter`;
