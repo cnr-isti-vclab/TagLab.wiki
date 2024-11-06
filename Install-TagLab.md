@@ -73,7 +73,7 @@ python3 install.py
 ```
 
 See the Windows instructions to install the version without the SAM network, that is demanding in terms of graphics hardware resources. 
-See the MacOs instructions on how to install the version without 
+See the MacOs install instructions on how to install the cpu version.
 
 
 ## MacOS
