@@ -1,10 +1,10 @@
 # Installing TagLab
 
-### Step 1: Dependencies
+### Windows
 
-Before installing TagLab, make sure that you have installed a 64 bit version of __Python 3.11__, and a working NVIDIA driver on Linux or Windows (AMD ROCm is supported only on Linux).
+Before installing TagLab, make sure that you have installed a 64 bit version of __Python 3.11__, and a working NVIDIA driver.
 
-__IMPORTANT NOTE: When installing Python on Windows be sure to add it to the PATH and check the Disable PATH Limit Length__ before exiting the setup (see the screenshots below, they are about Python 3.8 but the options are the same for Python 3.11). 
+__IMPORTANT NOTE: When installing Python on Windows be sure to add it to the PATH and check the Disable PATH Limit Length__ before exiting the setup (see the screenshots below). 
 
 <p align="center"">
 <img src="https://github.com/cnr-isti-vclab/TagLab/blob/main/docs/python-installation-add-to-PATH.png" width=600px>
@@ -17,7 +17,7 @@ You can check if Python is properly installed by running the following commands 
 python3 --version
 ```
 
-If you are not using MacOS, you can check if NVIDIA CUDA is properly installed by running the following commands in a shell:
+You can check if NVIDIA CUDA is properly installed by running the following commands in a shell:
 
 ```
 nvidia-smi
@@ -29,23 +29,50 @@ If everything is working correctly something similar should appear:
 
 If your CUDA version is older than 11.8, consider to upgrade your drivers!
 
-#### Windows
+You need also to install the Visual Studio Redistributable. Download them from this [link](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170). 
 
-Under Windows, you need also to install the Visual Studio Redistributable. Download them from this [link](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170). 
+#### Clone the repository
+Go on GitHub and just click on the "Clone or Download" button at the top of this page and unzip the whole package in a folder of your choice.
 
-#### Linux
+#### Launch TagLab installer
 
-Under Linux, if you use a debian-based distribution (e.g. Ubuntu), except for python and nvidia, there are no other real requirements: the TagLab installer will take care of get and install all the dependencies. If you do not use the APT package manager (not ubuntu or debian derived distros), you'll need to install manually the GDAL library (the command `gdal-config --version` should output the gdal library version), and `cmake`. Check out for your distribution how to install these two packages!
+- open a terminal (not a python prompt!);
+- change directory to the TagLab main directory: type `cd ` (be sure to type the space after `cd`) and then drag and drop into the terminal the TagLab folder; then click `enter`;
+- type the following command in the terminal:
 
-#### MacOS
+```
+python.exe install.py
+```
 
-On MacOS, the only real requirement (besides python) is the HomeBrew package manager: be sure to have it installed before running the installer. You can check [here](https://brew.sh/) the instructions on how to install it. If you don't want to install the HomeBrew package manager, be sure to install the gdal library manually (the command `gdal-config --version` should output the gdal library version), and `cmake`.
+
+
+### Linux
+
+Under Linux, if you use a debian-based distribution (e.g. Ubuntu), except for python and NVIDIA CUDA driver, there are no other real requirements (note that AMD ROCm is supported on Linux): the TagLab installer will take care of get and install all the dependencies. If you do not use the APT package manager (not ubuntu or debian derived distros), you'll need to install manually the GDAL library (the command `gdal-config --version` should output the gdal library version), and `cmake`. Check out for your distribution how to install these two packages!
+
+The next two steps are similar to the ones for Windows:
+
+#### Clone the repository
+Go on GitHub and just click on the "Clone or Download" button at the top of this page and unzip the whole package in a folder of your choice.
+
+#### Launch TagLab installer
+
+- open a terminal (not a python prompt!);
+- change directory to the TagLab main directory: type `cd ` (be sure to type the space after `cd`) and then drag and drop into the terminal the TagLab folder; then click `enter`;
+- type the following command in the terminal:
+
+```
+python3 install.py
+```
+
+
+### MacOS
+
+On MacOS, the only real requirement (besides python 3.11) is the HomeBrew package manager: be sure to have it installed before running the TagLab installer. You can check [here](https://brew.sh/) the instructions on how to install it. If you don't want to install the HomeBrew package manager, be sure to install the gdal library manually (the command `gdal-config --version` should output the gdal library version), and `cmake`.
 Take care that on MacOS the GPU accelerated version is not available, at the moment.
 
-### Step 2: Clone the repository
-Just click on the "Clone or Download" button at the top of this page and unzip the whole package in a folder of your choice.
 
-### Step 3: Launch TagLab installer
+#### Launch TagLab installer
 
 - open a terminal (not python prompt!);
 - change directory to the TagLab main directory: type `cd ` (be sure to type the space after `cd`) and then drag and drop into the terminal the TagLab folder; then click `enter`;
@@ -78,7 +105,8 @@ or, on Windows:
 python.exe install.py cpu
 ```
 
-### Step 4: Run
+### Run
+
 Just start `TagLab.py` from a command shell or your preferred Python IDE.
 
 From a terminal simply write:
