@@ -18,7 +18,7 @@ __IMPORTANT NOTE:__ Be sure to add Python to the PATH before exiting the setup (
 You can check if Python is properly installed by running the following commands in a shell:
 
 ```
-python3 --version
+python --version
 ```
 
 You can check if NVIDIA CUDA is properly installed by running the following commands in a shell:
