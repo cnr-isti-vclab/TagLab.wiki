@@ -9,7 +9,7 @@ To do this, just click on the "Clone or Download" button at the top of the TagLa
 
 Before installing TagLab, make sure that you have installed a 64 bit version of __Python 3.11__, and a working NVIDIA driver.
 
-__IMPORTANT NOTE: Be sure to add Python to the PATH before exiting the setup (see the screenshot below). 
+__IMPORTANT NOTE:__ Be sure to add Python to the PATH before exiting the setup (see the screenshot below). 
 
 <p align="center"">
 <img src="https://github.com/cnr-isti-vclab/TagLab/blob/main/docs/python-installation-add-to-PATH.png" width=600px>
