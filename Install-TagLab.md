@@ -51,7 +51,7 @@ The standard installation includes two segmentation tools based on the Segment A
 So, if such hardware requirements are too much for your graphics board, you can run the installation without SAM launching the installation script with the `NO-SAM` option:
 
 ```
-python.exe install.py NO-SAM
+python.exe install.py no-sam
 ``` 
 
 
